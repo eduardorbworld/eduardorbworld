@@ -25,6 +25,7 @@ Based in Rio de Janeiro, Brazil, I develop and explore practical software, AI co
 | **TFD Digital** | Private health protocol management system; integration validation pending. | Private project |
 | **OpenPDF Studio** | Local PDF tools in alpha development. | Private project |
 | **Codex Recovery Toolkit** | Codex recovery and troubleshooting toolkit. | [Repository](https://github.com/eduardorbworld/-codex-recovery-toolkit) |
+| **WORLD Display Studio** | Private · v0.1.0-alpha | Windows utility for Turing 3.5-inch auxiliary displays |
 | **Rolezin Frontin** | Client website | [Live demonstration](https://rolezinfrontin.lovable.app/) |
 
 ### Available software
@@ -51,6 +52,7 @@ Desenvolvo e exploro soluções digitais, ferramentas de software e conceitos de
 - **TFD Digital** — Sistema privado de gestão de protocolos de saúde; homologação pendente.
 - **OpenPDF Studio** — Ferramentas locais de PDF em desenvolvimento alpha.
 - **Codex Recovery Toolkit** — Ferramentas de recuperação e diagnóstico do Codex.
+- **WORLD Display Studio** — utilitário portátil para telas auxiliares Turing de 3,5 polegadas, Windows, v0.1.0-alpha.
 - [Rolezin Frontin](https://rolezinfrontin.lovable.app/) — demonstração pública de projeto comercial.
 
 ## Brand & engineering standards
