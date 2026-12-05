@@ -11,6 +11,7 @@ Intelligence · Software · Innovation
 | TFD Digital | Health | Private health protocol management system; integration validation pending. | No public source |
 | OpenPDF Studio | PDF | Local PDF tools in alpha development. | No public source |
 | Codex Recovery Toolkit | Developer tools | Codex recovery and troubleshooting toolkit. | [Repository](https://github.com/eduardorbworld/-codex-recovery-toolkit) |
+| WORLD Display Studio | Display utility | Private · v0.1.0-alpha | No public download |
 | Rolezin Frontin | Client website | Live demonstration | [Website only](https://rolezinfrontin.lovable.app/) |
 
 EDUARDORB WORLD is the umbrella identity for independent technology projects. Client branding remains distinct. A planned feature must never be advertised as implemented. Public demonstrations do not imply public source code.
